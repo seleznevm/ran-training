@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAN Trainer</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Train</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="all">All</string>
+    <string name="use_default">Use Default</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer_title">Training &amp; Practice Notice</string>
+    <string name="disclaimer_body">RAN Trainer is a Rapid Automatized Naming (RAN/RAS) practice and fluency-tracking tool for learners, parents, and educators. It is not a medical or clinical diagnostic device and does not replace a professional evaluation.</string>
+    <string name="disclaimer_accept">I Understand</string>
+
+    <!-- Home / Setup -->
+    <string name="home_subtitle">Rapid Automatized Naming</string>
+    <string name="profile_active">Profile</string>
+    <string name="streak_title">Daily Practice</string>
+    <string name="streak_days_fmt">%1$d-day streak</string>
+    <string name="daily_goal_fmt">Today: %1$d / %2$d sessions</string>
+    <string name="section_mode">Training Mode</string>
+    <string name="group_classic_ran">Classic RAN</string>
+    <string name="group_ras">Alternating (RAS)</string>
+    <string name="group_extended">Extended &amp; Stroop</string>
+    <string name="mode_letters">Letters</string>
+    <string name="mode_digits">Digits</string>
+    <string name="mode_colors">Colors</string>
+    <string name="mode_objects">Objects</string>
+    <string name="mode_ras2">RAS-2 (Letters + Digits)</string>
+    <string name="mode_ras3">RAS-3 (Letters + Digits + Colors)</string>
+    <string name="mode_stroop_words">Stroop Words</string>
+    <string name="mode_colored_digits">Colored Digits</string>
+    <string name="mode_colored_letters">Colored Letters</string>
+    <string name="mode_colored_objects">Colored Objects</string>
+    <string name="mode_random_mix">Random Mix</string>
+
+    <string name="stroop_instruction_label">Stroop Task</string>
+    <string name="stroop_name_color">Name Color</string>
+    <string name="stroop_name_symbol">Name Symbol / Word</string>
+
+    <string name="section_custom_symbols">Custom Symbols</string>
+    <string name="custom_symbols_hint">Select at least 3 symbols or use default set</string>
+    <string name="okabe_ito_toggle">Colorblind-safe palette (Okabe-Ito)</string>
+
+    <string name="section_grid">Grid &amp; Stimuli</string>
+    <string name="grid_rows">Rows</string>
+    <string name="grid_cols">Columns</string>
+    <string name="unique_count">Unique items</string>
+    <string name="total_items_fmt">Total: %1$d items</string>
+
+    <string name="section_timer">Timer</string>
+    <string name="timer_stopwatch">Stopwatch</string>
+    <string name="timer_countdown">Countdown</string>
+    <string name="countdown_seconds_fmt">%1$ds</string>
+
+    <string name="section_quick_options">Session Options</string>
+    <string name="opt_practice_row">Practice row before test</string>
+    <string name="opt_row_highlight">Row highlight guide</string>
+    <string name="opt_pacer">Visual pacer</string>
+    <string name="opt_hide_timer">Hide timer during test</string>
+    <string name="opt_audio_recording">Record audio locally</string>
+
+    <string name="cta_start_training">Start Training</string>
+
+    <!-- Training Session -->
+    <string name="session_title">RAN Session</string>
+    <string name="instruction_letters">Name each letter aloud from left to right, top to bottom, as fast and accurately as you can.</string>
+    <string name="instruction_digits">Name each digit aloud from left to right, top to bottom, as fast and accurately as you can.</string>
+    <string name="instruction_colors">Name each color aloud from left to right, top to bottom, as fast and accurately as you can.</string>
+    <string name="instruction_objects">Name each object aloud from left to right, top to bottom, as fast and accurately as you can.</string>
+    <string name="instruction_ras">Alternate naming each item aloud from left to right, top to bottom, as fast and accurately as you can.</string>
+    <string name="instruction_stroop_color">Name the INK COLOR of each item aloud — ignore the word or symbol.</string>
+    <string name="instruction_stroop_symbol">Name the WORD or SYMBOL aloud — ignore the ink color.</string>
+    <string name="instruction_mix">Name each item aloud from left to right, top to bottom.</string>
+
+    <string name="practice_banner_title">Practice Row</string>
+    <string name="practice_banner_desc">Warm up on these items, then tap Start Test when ready.</string>
+    <string name="btn_start_test">Start Test</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_refresh">New Matrix</string>
+    <string name="btn_finish">Finish</string>
+    <string name="btn_error">Error</string>
+    <string name="btn_self_correction">Self-Corr.</string>
+    <string name="timer_hidden_label">Hidden</string>
+    <string name="paused_banner">Paused</string>
+    <string name="ghost_pace_label">PB Pace</string>
+    <string name="rotate_for_full_grid">Rotate device for full grid</string>
+    <string name="page_indicator_fmt">Cols %1$d–%2$d of %3$d</string>
+    <string name="row_indicator_fmt">Row %1$d / %2$d</string>
+    <string name="btn_prev_row">Prev Row</string>
+    <string name="btn_next_row">Next Row</string>
+    <string name="recording_active">REC</string>
+    <string name="audio_permission_denied">Microphone permission denied — continuing without audio recording.</string>
+
+    <string name="confirm_refresh_title">Generate a new matrix?</string>
+    <string name="confirm_refresh_body">The current timed run will be reset and not saved.</string>
+    <string name="confirm_refresh_action">Reset &amp; Refresh</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Session Summary</string>
+    <string name="metric_total_time">Total Time</string>
+    <string name="metric_speed">Speed</string>
+    <string name="metric_items_per_sec_fmt">%.2f items/s</string>
+    <string name="metric_avg_item_ms_fmt">%.0f ms/item</string>
+    <string name="metric_accuracy">Accuracy</string>
+    <string name="metric_errors">Errors</string>
+    <string name="metric_self_corrections">Self-Corrections</string>
+    <string name="badge_personal_best">New Personal Best!</string>
+    <string name="compare_vs_pb">vs Personal Best</string>
+    <string name="compare_vs_last5">vs Last %1$d Avg</string>
+    <string name="compare_first_session">First session in this mode &amp; grid</string>
+    <string name="session_note_label">Session Note</string>
+    <string name="session_note_placeholder">Add observations, fatigue notes, or error patterns…</string>
+    <string name="audio_recording_title">Audio Recording</string>
+    <string name="audio_play">Play</string>
+    <string name="audio_stop">Stop</string>
+    <string name="audio_delete">Delete Audio</string>
+    <string name="btn_repeat_same_matrix">Repeat Same Matrix</string>
+    <string name="btn_new_matrix">New Matrix</string>
+    <string name="btn_home">Home</string>
+
+    <!-- History & Analytics -->
+    <string name="history_title">History &amp; Progress</string>
+    <string name="filter_profile">Profile</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_grid">Grid</string>
+    <string name="chart_title_speed">Speed Trend (items/sec)</string>
+    <string name="chart_title_duration">Duration Trend (sec)</string>
+    <string name="chart_toggle_speed">Speed</string>
+    <string name="chart_toggle_duration">Duration</string>
+    <string name="chart_empty">Complete at least 2 sessions to see a trend chart.</string>
+    <string name="history_empty">No sessions recorded yet. Start a training session to track progress.</string>
+    <string name="btn_export_csv">Export CSV</string>
+    <string name="export_empty">No sessions to export for the current filter.</string>
+    <string name="export_share_title">Share RAN Trainer CSV</string>
+    <string name="stat_sessions">Sessions</string>
+    <string name="stat_avg_speed">Avg Speed</string>
+    <string name="stat_best_speed">Best Speed</string>
+    <string name="stat_avg_accuracy">Avg Accuracy</string>
+
+    <!-- Settings & Profiles -->
+    <string name="settings_title">Settings &amp; Profiles</string>
+    <string name="section_profiles">Learner Profiles</string>
+    <string name="btn_add_profile">Add Profile</string>
+    <string name="dialog_create_profile">Create Profile</string>
+    <string name="dialog_edit_profile">Rename Profile</string>
+    <string name="dialog_delete_profile">Delete Profile?</string>
+    <string name="dialog_delete_profile_body">This will permanently remove %1$s and their session history.</string>
+    <string name="profile_name_label">Name</string>
+    <string name="profile_age_label">Age Group (optional)</string>
+
+    <string name="section_appearance">Appearance &amp; Accessibility</string>
+    <string name="pref_language">Language</string>
+    <string name="pref_dark_menus">Dark theme for menus</string>
+    <string name="pref_keep_test_light">Keep test surface light (#FFFFFF)</string>
+    <string name="pref_increased_line_spacing">Increased line spacing</string>
+    <string name="pref_okabe_ito">Colorblind-safe palette (Okabe-Ito)</string>
+
+    <string name="section_training_defaults">Training Controls</string>
+    <string name="pref_practice_row">Show practice row before test</string>
+    <string name="pref_hide_timer">Hide timer during test</string>
+    <string name="pref_row_highlight">Row highlight guide</string>
+    <string name="pref_pacer">Visual pacer</string>
+    <string name="pref_pacer_speed_fmt">Pacer speed: %.1f items/s</string>
+    <string name="pref_haptic">Haptic feedback on error taps</string>
+    <string name="pref_keep_screen_on">Keep screen awake during test</string>
+
+    <string name="section_audio">Audio Recording</string>
+    <string name="pref_audio_enabled">Record local audio during sessions</string>
+    <string name="btn_cleanup_audio">Clean up recordings older than 30 days</string>
+    <string name="cleanup_audio_result_fmt">Removed %1$d old recording(s).</string>
+
+    <string name="section_gamification">Motivation &amp; Goals</string>
+    <string name="pref_gamification">Show streak, daily goal &amp; PB pace</string>
+    <string name="pref_daily_goal_fmt">Daily goal: %1$d sessions</string>
+
+    <string name="section_about">About &amp; Disclaimer</string>
+    <string name="about_version_fmt">RAN Trainer v%1$s • 100%% Offline</string>
+
+    <string name="pref_specialist_mode">Specialist mode</string>
+    <string name="pref_specialist_mode_desc">Shows the Self-Correction counter during training for speech therapists and observers.</string>
+    <string name="pref_object_icon_style">Object icons (1,193)</string>
+    <string name="pref_icon_style_twemoji">Twemoji</string>
+    <string name="pref_icon_style_openmoji">OpenMoji</string>
+    <string name="pref_icon_style_emoji">Emoji</string>
+    <string name="pref_countdown_before_start">3-2-1 countdown before start</string>
+    <string name="countdown_tap_to_skip">Tap anywhere to start now</string>
+
+    <string name="section_quick_start">Quick Start</string>
+    <string name="section_customize_training">Customize Training</string>
+    <string name="preset_classic_ran_title">Classic RAN</string>
+    <string name="preset_classic_ran_sub">Letters · 5×10</string>
+    <string name="preset_objects_title">Objects 1,193</string>
+    <string name="preset_objects_sub">Random · ≤7 repeats</string>
+    <string name="preset_stroop_title">Stroop</string>
+    <string name="preset_stroop_sub">Color words · 5×8</string>
+    <string name="preset_ras3_title">RAS-3</string>
+    <string name="preset_ras3_sub">3 categories · 5×10</string>
+
+    <string name="object_category_label">Object Category</string>
+    <string name="obj_cat_all">All (1,193)</string>
+    <string name="obj_cat_animals_nature">Animals &amp; Nature</string>
+    <string name="obj_cat_food_drink">Food &amp; Drink</string>
+    <string name="obj_cat_travel_places">Travel &amp; Places</string>
+    <string name="obj_cat_objects">Everyday Objects</string>
+    <string name="obj_cat_activities">Sports &amp; Hobbies</string>
+    <string name="obj_cat_people_smileys">People</string>
+    <string name="obj_cat_symbols">Symbols</string>
+
+    <string name="portrait_mode_rows">By rows (swipe)</string>
+    <string name="portrait_mode_cols">By columns</string>
+
+    <string name="pref_adaptive_pacer">Adaptive Pacer (±0.1 items/s)</string>
+    <string name="pref_voice_vad">Voice auto-start &amp; stop (VAD)</string>
+    <string name="pref_speech_asr">Offline speech recognition (beta)</string>
+    <string name="vad_listening_label">Voice mic</string>
+    <string name="asr_heard_fmt">Heard: %1$s</string>
+
+    <string name="review_matrix_title">Interactive Matrix Review</string>
+    <string name="review_matrix_hint">Tap cells while listening to mark or clear errors.</string>
+    <string name="btn_show">Show</string>
+    <string name="btn_hide">Hide</string>
+    <string name="review_marked_errors_fmt">Marked errors: %1$d</string>
+    <string name="btn_save_errors">Save errors</string>
+
+    <string name="heatmap_title">Error &amp; Fatigue Heatmap</string>
+    <string name="heatmap_row_fmt">R%1$d</string>
+    <string name="heatmap_fatigue_warning_fmt">%1$d%% of marked errors occurred in rows 4–5 (possible attention fatigue).</string>
+    <string name="heatmap_empty_hint">Tap cells during a session or in Matrix Review to build your row-by-row error heatmap.</string>
+    <string name="heatmap_cat_stat_fmt">avg %1$.1f err · %2$.0f%% acc</string>
+
+    <string name="btn_export_pdf">PDF</string>
+    <string name="period_all">All time</string>
+    <string name="period_7_days">7 days</string>
+    <string name="period_30_days">30 days</string>
+
+    <string name="section_training_plan">Training Plan</string>
+    <string name="plan_day_progress_fmt">Day %1$d of %2$d</string>
+    <string name="plan_14d_short">14d</string>
+    <string name="plan_30d_short">30d</string>
+
+    <string name="section_backup">Local Backup (JSON)</string>
+    <string name="backup_desc">Export all profiles and sessions to a local JSON file or restore on another device.</string>
+    <string name="btn_backup_export">Export JSON</string>
+    <string name="btn_backup_import">Import JSON</string>
+    <string name="backup_import_success_fmt">Imported %1$d profile(s) and %2$d session(s).</string>
+    <string name="backup_import_error">Could not read backup file.</string>
+
+    <string name="onboarding_slide1_title">RAN &amp; RAS Training</string>
+    <string name="onboarding_slide1_body">Train rapid naming fluency with classic Letters, Digits, Colors, 1,193 Objects, alternating RAS, and Stroop grids — 100%% offline and private.</string>
+    <string name="onboarding_slide2_title">Best Viewing &amp; Voice Tracking</string>
+    <string name="onboarding_slide2_body">Rotate to landscape for full 5×10 grids without scrolling, or swipe row-by-row in portrait. Optional speech tracking grays out named cards and auto-stops at the finish.</string>
+    <string name="onboarding_slide3_title">Specialist Mode &amp; Disclaimer</string>
+    <string name="onboarding_slide3_body">Enable Specialist Mode in Settings for Self-Corrections, Audio Review, and Fatigue Heatmaps. Note: RAN Trainer is a training and screening aid, not a medical diagnostic tool.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Get Started</string>
+    <string name="btn_replay_onboarding">Show onboarding guide</string>
+
+    <string name="link_about_method">About the method →</string>
+    <string name="method_dialog_title">About RAN &amp; RAS</string>
+    <string name="method_dialog_close">Close</string>
+    <string name="method_sec1_title">Scientific Background</string>
+    <string name="method_sec1_body">Rapid Automatized Naming (RAN) and Rapid Alternating Stimulus (RAS) were developed by Martha Denckla and Rita Rudel (1974–1976) and expanded by Maryanne Wolf &amp; Patricia Bowers (1999, Double-Deficit Hypothesis). Naming speed is one of the strongest predictors of reading fluency across languages.</string>
+    <string name="method_sec2_title">Cognitive Mechanisms</string>
+    <string name="method_sec2_body">A RAN task synchronizes four brain systems in real time: visual recognition, left-to-right eye saccades, rapid lexical/phonological retrieval from long-term memory, and speech articulation.</string>
+    <string name="method_sec3_title">Why Multiple Modes Matter</string>
+    <string name="method_sec3_body">Classic RAN (letters, digits, colors) builds automaticity. RAS-2 and RAS-3 train cognitive flexibility and attention switching. Stroop &amp; colored stimuli strengthen inhibitory control, while 1,193 Objects expand visual categorization and lexical access.</string>
+    <string name="method_sec4_title">How to Practice</string>
+    <string name="method_sec4_body">Train 5–15 minutes per day, tracking items/sec and accuracy. This app is an offline training and auxiliary screening tool — it does not provide medical diagnoses.</string>
+
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
+    <string name="history_err_pill_fmt">%1$d err</string>
+</resources>

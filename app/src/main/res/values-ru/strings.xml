@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAN Тренажёр</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Тренировка</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Common -->
+    <string name="ok">ОК</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="close">Закрыть</string>
+    <string name="all">Все</string>
+    <string name="use_default">По умолчанию</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer_title">Важное уведомление</string>
+    <string name="disclaimer_body">RAN Тренажёр — инструмент для тренировки быстрого автоматизированного называния (RAN/RAS) и отслеживания темпа чтения. Приложение не является медицинским диагностическим прибором и не заменяет консультацию специалиста.</string>
+    <string name="disclaimer_accept">Понятно</string>
+
+    <!-- Home / Setup -->
+    <string name="home_subtitle">Быстрое автоматизированное называние</string>
+    <string name="profile_active">Профиль</string>
+    <string name="streak_title">Ежедневная практика</string>
+    <string name="streak_days_fmt">Серия: %1$d дн.</string>
+    <string name="daily_goal_fmt">Сегодня: %1$d / %2$d сессий</string>
+    <string name="section_mode">Режим тренировки</string>
+    <string name="group_classic_ran">Классический RAN</string>
+    <string name="group_ras">Чередование (RAS)</string>
+    <string name="group_extended">Расширенный и Струп</string>
+    <string name="mode_letters">Буквы</string>
+    <string name="mode_digits">Цифры</string>
+    <string name="mode_colors">Цвета</string>
+    <string name="mode_objects">Предметы</string>
+    <string name="mode_ras2">RAS-2 (Буквы + Цифры)</string>
+    <string name="mode_ras3">RAS-3 (Буквы + Цифры + Цвета)</string>
+    <string name="mode_stroop_words">Слова Струпа</string>
+    <string name="mode_colored_digits">Цветные цифры</string>
+    <string name="mode_colored_letters">Цветные буквы</string>
+    <string name="mode_colored_objects">Цветные предметы</string>
+    <string name="mode_random_mix">Случайный микс</string>
+
+    <string name="stroop_instruction_label">Задача Струпа</string>
+    <string name="stroop_name_color">Называть цвет</string>
+    <string name="stroop_name_symbol">Называть символ / слово</string>
+
+    <string name="section_custom_symbols">Свой набор символов</string>
+    <string name="custom_symbols_hint">Выберите минимум 3 символа или используйте набор по умолчанию</string>
+    <string name="okabe_ito_toggle">Палитра для дальтоников (Okabe-Ito)</string>
+
+    <string name="section_grid">Сетка и стимулы</string>
+    <string name="grid_rows">Строки</string>
+    <string name="grid_cols">Столбцы</string>
+    <string name="unique_count">Уникальных элементов</string>
+    <string name="total_items_fmt">Всего: %1$d элементов</string>
+
+    <string name="section_timer">Таймер</string>
+    <string name="timer_stopwatch">Секундомер</string>
+    <string name="timer_countdown">Обратный отсчёт</string>
+    <string name="countdown_seconds_fmt">%1$d с</string>
+
+    <string name="section_quick_options">Опции сессии</string>
+    <string name="opt_practice_row">Тренировочная строка перед тестом</string>
+    <string name="opt_row_highlight">Подсветка текущей строки</string>
+    <string name="opt_pacer">Визуальный пейсер</string>
+    <string name="opt_hide_timer">Скрыть таймер во время теста</string>
+    <string name="opt_audio_recording">Локальная запись аудио</string>
+
+    <string name="cta_start_training">Начать тренировку</string>
+
+    <!-- Training Session -->
+    <string name="session_title">Сессия RAN</string>
+    <string name="instruction_letters">Называйте каждую букву вслух слева направо, сверху вниз, максимально быстро и точно.</string>
+    <string name="instruction_digits">Называйте каждую цифру вслух слева направо, сверху вниз, максимально быстро и точно.</string>
+    <string name="instruction_colors">Называйте каждый цвет вслух слева направо, сверху вниз, максимально быстро и точно.</string>
+    <string name="instruction_objects">Называйте каждый предмет вслух слева направо, сверху вниз, максимально быстро и точно.</string>
+    <string name="instruction_ras">Чередуйте называние элементов вслух слева направо, сверху вниз, максимально быстро и точно.</string>
+    <string name="instruction_stroop_color">Называйте ЦВЕТ чернил каждого элемента — игнорируйте слово или символ.</string>
+    <string name="instruction_stroop_symbol">Называйте СЛОВО или СИМВОЛ — игнорируйте цвет чернил.</string>
+    <string name="instruction_mix">Называйте каждый элемент вслух слева направо, сверху вниз.</string>
+
+    <string name="practice_banner_title">Пробная строка</string>
+    <string name="practice_banner_desc">Разомнитесь на этих элементах и нажмите «Начать тест».</string>
+    <string name="btn_start_test">Начать тест</string>
+    <string name="btn_pause">Пауза</string>
+    <string name="btn_resume">Продолжить</string>
+    <string name="btn_refresh">Новая матрица</string>
+    <string name="btn_finish">Завершить</string>
+    <string name="btn_error">Ошибка</string>
+    <string name="btn_self_correction">Самоиспр.</string>
+    <string name="timer_hidden_label">Скрыт</string>
+    <string name="paused_banner">Пауза</string>
+    <string name="ghost_pace_label">Темп рекорда</string>
+    <string name="rotate_for_full_grid">Поверните экран для полной сетки</string>
+    <string name="page_indicator_fmt">Столбцы %1$d–%2$d из %3$d</string>
+    <string name="row_indicator_fmt">Строка %1$d / %2$d</string>
+    <string name="btn_prev_row">Пред. строка</string>
+    <string name="btn_next_row">След. строка</string>
+    <string name="recording_active">ЗАП</string>
+    <string name="audio_permission_denied">Доступ к микрофону отклонён — сессия продолжится без записи.</string>
+
+    <string name="confirm_refresh_title">Создать новую матрицу?</string>
+    <string name="confirm_refresh_body">Текущая попытка будет сброшена и не сохранится.</string>
+    <string name="confirm_refresh_action">Сбросить</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Итоги сессии</string>
+    <string name="metric_total_time">Общее время</string>
+    <string name="metric_speed">Скорость</string>
+    <string name="metric_items_per_sec_fmt">%.2f эл./с</string>
+    <string name="metric_avg_item_ms_fmt">%.0f мс/эл.</string>
+    <string name="metric_accuracy">Точность</string>
+    <string name="metric_errors">Ошибки</string>
+    <string name="metric_self_corrections">Самоисправления</string>
+    <string name="badge_personal_best">Новый личный рекорд!</string>
+    <string name="compare_vs_pb">к личному рекорду</string>
+    <string name="compare_vs_last5">к среднему за %1$d</string>
+    <string name="compare_first_session">Первая сессия в этом режиме и сетке</string>
+    <string name="session_note_label">Заметка к сессии</string>
+    <string name="session_note_placeholder">Наблюдения, утомляемость или частые ошибки…</string>
+    <string name="audio_recording_title">Аудиозапись</string>
+    <string name="audio_play">Слушать</string>
+    <string name="audio_stop">Стоп</string>
+    <string name="audio_delete">Удалить запись</string>
+    <string name="btn_repeat_same_matrix">Повторить эту матрицу</string>
+    <string name="btn_new_matrix">Новая матрица</string>
+    <string name="btn_home">На главную</string>
+
+    <!-- History & Analytics -->
+    <string name="history_title">История и прогресс</string>
+    <string name="filter_profile">Профиль</string>
+    <string name="filter_category">Категория</string>
+    <string name="filter_grid">Сетка</string>
+    <string name="chart_title_speed">Динамика скорости (эл./сек)</string>
+    <string name="chart_title_duration">Динамика времени (сек)</string>
+    <string name="chart_toggle_speed">Скорость</string>
+    <string name="chart_toggle_duration">Время</string>
+    <string name="chart_empty">Завершите минимум 2 сессии для отображения графика.</string>
+    <string name="history_empty">Сессий пока нет. Запустите тренировку, чтобы отслеживать прогресс.</string>
+    <string name="btn_export_csv">Экспорт CSV</string>
+    <string name="export_empty">Нет сессий для экспорта по текущему фильтру.</string>
+    <string name="export_share_title">Поделиться CSV RAN Тренажёра</string>
+    <string name="stat_sessions">Сессии</string>
+    <string name="stat_avg_speed">Ср. скорость</string>
+    <string name="stat_best_speed">Лучшая</string>
+    <string name="stat_avg_accuracy">Ср. точность</string>
+
+    <!-- Settings & Profiles -->
+    <string name="settings_title">Настройки и профили</string>
+    <string name="section_profiles">Профили учеников</string>
+    <string name="btn_add_profile">Добавить профиль</string>
+    <string name="dialog_create_profile">Новый профиль</string>
+    <string name="dialog_edit_profile">Переименовать профиль</string>
+    <string name="dialog_delete_profile">Удалить профиль?</string>
+    <string name="dialog_delete_profile_body">Профиль %1$s и вся его история сессий будут удалены.</string>
+    <string name="profile_name_label">Имя</string>
+    <string name="profile_age_label">Возрастная группа (необязательно)</string>
+
+    <string name="section_appearance">Внешний вид и доступность</string>
+    <string name="pref_language">Язык</string>
+    <string name="pref_dark_menus">Тёмная тема для меню</string>
+    <string name="pref_keep_test_light">Светлый фон теста (#FFFFFF)</string>
+    <string name="pref_increased_line_spacing">Увеличенный межстрочный интервал</string>
+    <string name="pref_okabe_ito">Палитра Okabe-Ito (для дальтоников)</string>
+
+    <string name="section_training_defaults">Параметры тренировки</string>
+    <string name="pref_practice_row">Пробная строка перед тестом</string>
+    <string name="pref_hide_timer">Скрывать таймер во время теста</string>
+    <string name="pref_row_highlight">Подсветка активной строки</string>
+    <string name="pref_pacer">Визуальный пейсер</string>
+    <string name="pref_pacer_speed_fmt">Скорость пейсера: %.1f эл./с</string>
+    <string name="pref_haptic">Виброотклик при отметке ошибки</string>
+    <string name="pref_keep_screen_on">Не выключать экран во время теста</string>
+
+    <string name="section_audio">Аудиозапись</string>
+    <string name="pref_audio_enabled">Записывать аудио локально во время теста</string>
+    <string name="btn_cleanup_audio">Удалить записи старше 30 дней</string>
+    <string name="cleanup_audio_result_fmt">Удалено старых записей: %1$d.</string>
+
+    <string name="section_gamification">Мотивация и цели</string>
+    <string name="pref_gamification">Показывать серию, цель дня и темп рекорда</string>
+    <string name="pref_daily_goal_fmt">Цель дня: %1$d сессий</string>
+
+    <string name="section_about">О приложении</string>
+    <string name="about_version_fmt">RAN Тренажёр v%1$s • 100%% оффлайн</string>
+
+    <string name="pref_specialist_mode">Режим специалиста</string>
+    <string name="pref_specialist_mode_desc">Показывает кнопку «Самоисправление» во время тренировки для логопеда или наблюдателя.</string>
+    <string name="pref_object_icon_style">Иконки предметов (1193)</string>
+    <string name="pref_icon_style_twemoji">Twemoji</string>
+    <string name="pref_icon_style_openmoji">OpenMoji</string>
+    <string name="pref_icon_style_emoji">Эмодзи</string>
+    <string name="pref_countdown_before_start">Отсчёт 3-2-1 перед стартом</string>
+    <string name="countdown_tap_to_skip">Нажмите, чтобы начать сразу</string>
+
+    <string name="section_quick_start">Быстрый старт</string>
+    <string name="section_customize_training">Настроить тренировку</string>
+    <string name="preset_classic_ran_title">Классический RAN</string>
+    <string name="preset_classic_ran_sub">Буквы · 5×10</string>
+    <string name="preset_objects_title">Предметы 1193</string>
+    <string name="preset_objects_sub">Случайные · до 7 повторов</string>
+    <string name="preset_stroop_title">Струп</string>
+    <string name="preset_stroop_sub">Цветные слова · 5×8</string>
+    <string name="preset_ras3_title">RAS-3</string>
+    <string name="preset_ras3_sub">3 категории · 5×10</string>
+
+    <string name="object_category_label">Категория предметов</string>
+    <string name="obj_cat_all">Все (1193)</string>
+    <string name="obj_cat_animals_nature">Животные и природа</string>
+    <string name="obj_cat_food_drink">Еда и напитки</string>
+    <string name="obj_cat_travel_places">Транспорт и места</string>
+    <string name="obj_cat_objects">Быт и предметы</string>
+    <string name="obj_cat_activities">Спорт и хобби</string>
+    <string name="obj_cat_people_smileys">Люди</string>
+    <string name="obj_cat_symbols">Символы</string>
+
+    <string name="portrait_mode_rows">По строкам (свайп)</string>
+    <string name="portrait_mode_cols">По столбцам</string>
+
+    <string name="pref_adaptive_pacer">Адаптивный Pacer (±0.1 эл/с)</string>
+    <string name="pref_voice_vad">Автостарт и стоп по голосу (VAD)</string>
+    <string name="pref_speech_asr">Оффлайн распознавание речи (бета)</string>
+    <string name="vad_listening_label">Микрофон (VAD)</string>
+    <string name="asr_heard_fmt">Распознано: %1$s</string>
+
+    <string name="review_matrix_title">Интерактивный разбор матрицы</string>
+    <string name="review_matrix_hint">Нажимайте на ячейки во время прослушивания, чтобы отметить ошибки.</string>
+    <string name="btn_show">Показать</string>
+    <string name="btn_hide">Скрыть</string>
+    <string name="review_marked_errors_fmt">Отмечено ошибок: %1$d</string>
+    <string name="btn_save_errors">Сохранить ошибки</string>
+
+    <string name="heatmap_title">Тепловая карта ошибок и утомляемости</string>
+    <string name="heatmap_row_fmt">Стр %1$d</string>
+    <string name="heatmap_fatigue_warning_fmt">%1$d%% отмеченных ошибок пришлось на 4–5 строки (признак утомляемости внимания).</string>
+    <string name="heatmap_empty_hint">Отмечайте ошибки тапом по ячейкам во время теста или в разборе матрицы, чтобы увидеть карту по строкам.</string>
+    <string name="heatmap_cat_stat_fmt">ср. %1$.1f ош. · %2$.0f%% точн.</string>
+
+    <string name="btn_export_pdf">PDF</string>
+    <string name="period_all">Всё время</string>
+    <string name="period_7_days">7 дней</string>
+    <string name="period_30_days">30 дней</string>
+
+    <string name="section_training_plan">Программа тренировок</string>
+    <string name="plan_day_progress_fmt">День %1$d из %2$d</string>
+    <string name="plan_14d_short">14 дн.</string>
+    <string name="plan_30d_short">30 дн.</string>
+
+    <string name="section_backup">Локальный бэкап (JSON)</string>
+    <string name="backup_desc">Сохраните все профили и историю в локальный JSON-файл или перенесите на другое устройство.</string>
+    <string name="btn_backup_export">Экспорт JSON</string>
+    <string name="btn_backup_import">Импорт JSON</string>
+    <string name="backup_import_success_fmt">Импортировано: профилей — %1$d, сессий — %2$d.</string>
+    <string name="backup_import_error">Не удалось прочитать файл бэкапа.</string>
+
+    <string name="onboarding_slide1_title">Тренировки RAN и RAS</string>
+    <string name="onboarding_slide1_body">Развивайте беглость называния с буквами, цифрами, цветами, 1 193 предметами, чередованием RAS и Струп-таблицами — полностью оффлайн.</string>
+    <string name="onboarding_slide2_title">Удобный экран и голос</string>
+    <string name="onboarding_slide2_body">Поверните телефон горизонтально для полной сетки 5×10 без прокрутки или листайте по строкам свайпом. Голосовое отслеживание отмечает пройденные карточки серым и само останавливает таймер.</string>
+    <string name="onboarding_slide3_title">Режим специалиста и дисклеймер</string>
+    <string name="onboarding_slide3_body">В Настройках можно включить Режим специалиста (Самоисправления, разбор аудио и тепловая карта). Приложение предназначено для тренировок и вспомогательного скрининга и не ставит медицинских диагнозов.</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="btn_replay_onboarding">Показать обучение (онбординг)</string>
+
+    <string name="link_about_method">О методе →</string>
+    <string name="method_dialog_title">О методе RAN и RAS</string>
+    <string name="method_dialog_close">Закрыть</string>
+    <string name="method_sec1_title">Научное обоснование</string>
+    <string name="method_sec1_body">Методики Rapid Automatized Naming (RAN — быстрое автоматизированное называние) и Rapid Alternating Stimulus (RAS — быстрое чередование стимулов) разработаны нейропсихологами Мартой Денклой и Ритой Рудель (1974–1976) и развиты Мэриэнн Вулф и Патрисией Бауэрс (1999, гипотеза двойного дефицита). Скорость называния — один из самых надёжных предикторов беглости чтения.</string>
+    <string name="method_sec2_title">Когнитивные механизмы</string>
+    <string name="method_sec2_body">Во время упражнения синхронно работают четыре системы мозга: зрительное распознавание, плавные саккадические движения глаз слева направо, быстрое извлечение фонологической формы из долговременной памяти (лексический доступ) и артикуляция.</string>
+    <string name="method_sec3_title">Зачем нужны разные режимы</string>
+    <string name="method_sec3_body">Классический RAN (буквы, цифры, цвета) развивает автоматизм. RAS-2 и RAS-3 тренируют переключение внимания и когнитивную гибкость. Струп и цветные стимулы укрепляют ингибиторный контроль, а 1 193 предмета — скорость визуальной категоризации и словарного доступа.</string>
+    <string name="method_sec4_title">Рекомендации</string>
+    <string name="method_sec4_body">Занимайтесь по 5–15 минут в день, отслеживая темп (эл/сек) и точность. Приложение предназначено для тренировок и вспомогательного скрининга и не заменяет медицинскую диагностику.</string>
+
+    <string name="date_today">Сегодня</string>
+    <string name="date_yesterday">Вчера</string>
+    <string name="history_err_pill_fmt">%1$d ош.</string>
+</resources>

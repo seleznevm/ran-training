@@ -1,0 +1,23 @@
+# R8 / ProGuard keep rules for RAN Trainer (Room, Koin, DataStore, Coroutines)
+
+# Room Database & Entities
+-keep class * extends androidx.room.RoomDatabase
+-keep @androidx.room.Entity class *
+-keep class com.example.ran_training.data.local.db.** { *; }
+
+# Domain enums used by Room TypeConverters & JSON Backup
+-keepclassmembers enum com.example.ran_training.domain.model.** {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
+
+# Koin DI ViewModels & Modules
+-keep class com.example.ran_training.di.** { *; }
+-keep class * extends androidx.lifecycle.ViewModel {
+    public <init>(...);
+}
+
+# Coroutines & DataStore
+-keepnames class kotlinx.coroutines.internal.MainDispatcherFactory {}
+-keepnames class kotlinx.coroutines.CoroutineExceptionHandler {}
+-dontwarn kotlinx.coroutines.**
